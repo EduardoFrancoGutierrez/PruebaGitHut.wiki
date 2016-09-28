@@ -1,2 +1,2 @@
-# titulo prueba
+# **titulo prueba**
 Welcome to the PruebaGitHut wiki!
