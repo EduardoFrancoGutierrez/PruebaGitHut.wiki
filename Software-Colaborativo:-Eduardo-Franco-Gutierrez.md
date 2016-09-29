@@ -53,7 +53,7 @@ Se pretende realizar la mejora donde incluya el metodo de mayot de dos fraciones
 
 
 
-### titulo prueba
+# titulo prueba
 Welcome to the PruebaGitHut wiki!
 > as 
 >>
