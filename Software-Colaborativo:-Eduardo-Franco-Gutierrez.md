@@ -1,4 +1,4 @@
-# Mejora de Point
+### # Mejora de Point
 Como podemos comprobar en el proyecto se encuentra la clase **Point** donde maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades, en él se quiere realizar la mejora de **aumentar a una tercera coordenada**, la clase es la siguiente:
 ````java
 public class Point {
